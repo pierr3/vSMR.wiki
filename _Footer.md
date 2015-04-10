@@ -1,0 +1,1 @@
+vSMR Plugin for EuroScope 3.2
