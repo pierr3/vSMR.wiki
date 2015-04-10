@@ -13,3 +13,5 @@ You should probably start by reading this:
 
 If you have an issue with plugin, and only **after** you've read through this, post an issue on github:
 [Raise an issue](https://github.com/pierr3/vSMR/issues)
+
+If you have a suggestion, and please think twice before posting, raise an issue and tag it as "enhancement" [Raise an issue for an enhancement](https://github.com/pierr3/vSMR/issues)
