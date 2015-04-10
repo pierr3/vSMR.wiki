@@ -10,6 +10,7 @@ You should probably start by reading this:
 * [Tags and symbology](https://github.com/pierr3/vSMR/wiki/Tags-and-symbology)
 * [Approach window](https://github.com/pierr3/vSMR/wiki/Approach-window)
 * [Using RIMCAS](https://github.com/pierr3/vSMR/wiki/RIMCAS)
+* [CPDLC clearance system](https://github.com/pierr3/vSMR/wiki/CPDLC-Clearance-system)
 
 If you have an issue with plugin, and only **after** you've read through this, post an issue on github:
 [Raise an issue](https://github.com/pierr3/vSMR/issues)
