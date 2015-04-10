@@ -4,7 +4,10 @@ Here you should find out everything that there is to know about the plugin, feel
 
 You should probably start by reading this:
 
-* Installing the plugin
+* [Installing or Updating the plugin](https://github.com/pierr3/vSMR/wiki/Installing-and-updating-the-plugin)
+* [Setting up the ground radar](https://github.com/pierr3/vSMR/wiki/Setting-up-the-ground-radar)
+* [Menu bar explained](https://github.com/pierr3/vSMR/wiki/Menu-Bar)
+* [Using RIMCAS](https://github.com/pierr3/vSMR/wiki/RIMCAS)
 
 If you have an issue with plugin, and only **after** you've read through this, post an issue on github:
 [Raise an issue](https://github.com/pierr3/vSMR/issues)
