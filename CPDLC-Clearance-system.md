@@ -25,7 +25,7 @@ Once the plugin is configured, you need to add the tag items to your lists, the 
 
 The plugin is now set up to use Hoppie's CPDLC. Now to use it:
 
-When you login as a controller, make sure no one else is logged on Hoppie's network with the callsign you want to use, then type `.smr connect` in chat. This will connect you to Hoppie's network and you'll receive a confirmation message.
+When you login as a controller and **make sure** no one else is logged on Hoppie's network with the callsign you want to use, then type `.smr connect` in chat. This will connect you to Hoppie's network and you'll receive a confirmation message.
 
 Don't forget to put in your controllers remark your logon callsign and that you have datalink clearance available!
 
