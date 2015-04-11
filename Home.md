@@ -2,6 +2,13 @@
 
 Here you should find out everything that there is to know about the plugin, feel free to complete the wiki if you feel like it.
 
+Features:
+* Custom aircraft polygons with history trails.
+* Realistic aircraft tags.
+* RIMCAS simulation.
+* Approach view window.
+* Hoppie CPDLC clearance system integration.
+
 You should probably start by reading this:
 
 * [Installing or Updating the plugin](https://github.com/pierr3/vSMR/wiki/Installing-and-updating-the-plugin)
