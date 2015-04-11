@@ -10,7 +10,7 @@
     * Tag Colour 2: Select the second tag color set (Green departure, red arrivals)
     * 2nd line: Toggles between a two line tag (Callsign, A/c type and, runway for departure, s/pad for arrivals)
   * Primary target: Toggles the display of yellow primary targets for aircrafts
-  * Opens the Approche window
+  * Opens the approach window
 
 3. RIMCAS menu
   * CA Monitor: Toggles a list of runways that RIMCAS should monitor for incursions
