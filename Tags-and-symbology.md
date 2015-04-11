@@ -10,7 +10,7 @@ An aircraft with his transponder on is represented by a big white diamond.
 
 Arrival and departure aircrafts have different tags.
 
-Departure tags have one of the following color depending on your configuration: Blue, Green
+Departure tags have will be either blue or green depending on your configuration.
 Departure tags are red.
 
 **1. Departure tags**
