@@ -43,4 +43,6 @@ Clicking confirm will open up a popup which allows you to review the clearance t
 
 When you click send, a yellow "V" code will be set in the list until the aircraft replies with a wilco message, when it does so, the "V" will turn green, confirming the aircraft has received the clearance and accepted it.
 
+To log off Hoppie's network type `.smr connect` into the chat - you will receive a confirmation message that you have logged off the network.
+
 See an operational example here: <https://www.youtube.com/watch?v=JMAFFmoD6f0>
