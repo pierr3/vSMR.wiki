@@ -35,12 +35,12 @@ When you receive a clearance request a flashing "R" will appear in the list. Cli
 * Voice: Sends an "Unable, contact by voice" message
 
 Before clicking confirm, make sure everything is set up correctly in EuroScope, the right runway, the right SID, the right initial altitude, the right squawk... 
-Clicking confirm will open up a popup which allows you to review the clearance to be sent to the pilot. In the windows, a couple of things can be set:
+Clicking confirm will open up a popup which allows you to review the clearance to be sent to the pilot. In the window, a couple of things can be set:
 * TSAT: The targeted start up time (optional)
 * CTOT: The calculated take off time (optional)
 * NEXT FREQ: The frequency that the pilot should contact for push and start on voice, might be your own.
 * MESSAGE: A custom message (optional)
 
-If you click send, a yellow "V" code will be set in the list until the aircraft replies with a wilco message, when he does so, the "V" will turn green, confirming the aircraft has received the clearance and accepted it.
+When you click send, a yellow "V" code will be set in the list until the aircraft replies with a wilco message, when it does so, the "V" will turn green, confirming the aircraft has received the clearance and accepted it.
 
-See an operational exemple here: <https://www.youtube.com/watch?v=JMAFFmoD6f0>
+See an operational example here: <https://www.youtube.com/watch?v=JMAFFmoD6f0>
