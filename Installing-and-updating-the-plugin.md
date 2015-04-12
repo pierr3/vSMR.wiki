@@ -7,7 +7,7 @@
 
 3. Launch EuroScope with you favorite profile. Click the "Other SET" button, then "Plug-ins", hit "Load" and load up the plugin's DLL file, you do not need to change anything else in this window. Hit the "Close" button".
 
-4. The plugin is now installed, see "Using the ground radar" for more on how to use the plugin.
+4. The plugin is now installed, see [Setting up the ground radar](https://github.com/pierr3/vSMR/wiki/Setting-up-the-ground-radar) for more on how to use the plugin.
 
 ### Updating the plugin
 
