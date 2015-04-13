@@ -1,7 +1,7 @@
 ![](https://dl.dropboxusercontent.com/u/14731896/ShareX/2015/04/2015-04-10_21-16-51.png)
 
 1. ICAO Code of the controlled airport
-  * Click to enter the ICAO code of the airport you want to control
+  * Click to enter the ICAO code of the airport you want to control (in capitals).
 
 2. Display menu
   * QDR: Toggles a line between the airport and the mouse cursor, showing the distance in meters and the bearing in degrees
