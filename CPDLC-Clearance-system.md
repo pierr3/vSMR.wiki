@@ -46,3 +46,5 @@ When you click send, a yellow "V" code will be set in the list until the aircraf
 To log off Hoppie's network type `.smr connect` into the chat - you will receive a confirmation message that you have logged off the network.
 
 See an operational example here: <https://www.youtube.com/watch?v=JMAFFmoD6f0>
+
+Pilots can see a guide for using the pilot client here <http://community.vatsim-uk.co.uk/topic/31560-pdc-pictoral-beginners-guide/>
