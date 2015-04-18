@@ -12,9 +12,9 @@ Using it is pretty simple, first you need to configure the plugin:
 
 Once the plugin is configured, you need to add the tag items to your lists, the best place to put it is in the departure list:
 
-1. Click the little "S" on the departure list
+1. Click the little "S" on the departure list.
 
-2. Selected the item in the list that would like to be followed by the CPDLC clearance indicator, and click "Add Item"
+2. Selected the item in the list that would like to be followed by the CPDLC clearance indicator, and click "Add Item".
 
 3. For the newly selected item, select the following options:
  * Tag Item type: vSMR / Datalink clearance
@@ -34,11 +34,11 @@ When you receive a clearance request a flashing "R" will appear in the list. Cli
 * Standby: Sends a "standby" message and sets in the list an "S" code.
 * Voice: Sends an "Unable, contact by voice" message.
 
-Before clicking confirm, make sure everything is set up correctly in EuroScope, the right runway, the right SID, the right initial altitude, the right squawk... 
+Before clicking confirm, make sure everything is set up correctly in EuroScope, the right runway, the right SID, the right initial altitude, the right squawk e.t.c..
 Clicking confirm will open up a popup which allows you to review the clearance to be sent to the pilot. In the window, a couple of things can be set:
 * TSAT: The targeted start up time (optional).
 * CTOT: The calculated take off time (optional).
-* NEXT FREQ: The frequency that the pilot should contact for push and start on voice, if different to your frequency (optional).
+* NEXT FREQ: The frequency that the pilot should contact for push and start on voice - if it is different to your frequency (optional).
 * MESSAGE: A custom message (optional).
 
 When you click send, a yellow "V" code will be set in the list until the aircraft replies with a wilco message, when it does so, the "V" will turn green, confirming the aircraft has received the clearance and accepted it.
