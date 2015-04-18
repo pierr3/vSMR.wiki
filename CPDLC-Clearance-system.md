@@ -10,7 +10,7 @@ Using it is pretty simple, first you need to configure the plugin:
 
 3. Press "OK", the settings will save by the plugin. **Caution:** Your logon password will be stored in plain text.
 
-![](http://w50.co.uk/images/vSMR/CPDLC/Settings.PNG)
+![](http://w50.co.uk/images/vSMR/CPDLC/Settings.PNG?new)
 
 Once the plugin is configured, you need to add the tag items to your lists, the best place to put it is in the departure list:
 
