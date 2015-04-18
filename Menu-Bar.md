@@ -13,7 +13,7 @@
     * ![](http://w50.co.uk/images/vSMR/Menu%20Bar/Tags.PNG)
     * Tag Colour 1: Select the first tag color set (Blue departure, red arrivals).
     * Tag Colour 2: Select the second tag color set (Green departure, red arrivals).
-    * 2nd line: Toggles between a two line tag (Callsign, communication type, aircraft type/squawk warning and runway for departure (departures only) or gate (arrivals only)) and a one line tag (Callsign and communication type).
+    * 2nd line: Toggles between a two line tag (Callsign, communication type, aircraft type/squawk warning and runway for departure (departures only) or gate (arrivals only)) and a one line tag (Callsign, communication type and aircraft type/squawk warning).
     * Hide a/c type: Removes the aircraft type from the two line tag.
     * Display squawk warning: Shows the assigned squawk in the aircraft tag when it has not been set by the pilot instead of the aircraft type (the warning will not show if the "Hide a/c type" option is ticked).
     * Display aspeed for gate: Fetches the gate for arrivals from the aircraft's assigned speed instead of from the scratchpad.
