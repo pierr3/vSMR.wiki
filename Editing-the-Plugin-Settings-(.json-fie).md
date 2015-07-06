@@ -6,8 +6,8 @@ The settings file allows the customization of the following:
 
 1. Fonts
  * The font used for text that vSMR displays.
- * The font styling/weight e.g. bold, italic e.t.c.
- * The font sizes.
+ * The font styling/weight, available font weights are: "Regular", "Bold", and "Italic"
+ * The font sizes, size1 will be the default size.
 
 2. Filters for when Aircraft should Appear on the SMR
  * The maximum aircraft altitude.
