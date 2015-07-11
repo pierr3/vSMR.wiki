@@ -1,16 +1,130 @@
-The majority of vSMRs settings are read from a '.json' file called "vSMR_Profiles.json" located in the same directory that that plugin is located in.
+The majority of vSMRs settings are read from a '.json' file called "vSMR_Profiles.json" located in the same directory that that plugin is in. This can be opened in any plain test editor such as Notepad.
 
-By default this file contains two profiles: "Default" and "AVISO", which can be selected via the [Menu](https://github.com/pierr3/vSMR/wiki/Menu-Bar).
+By default this file contains two profiles: "Default" and "AVISO", which can be selected via the [Menu](https://github.com/pierr3/vSMR/wiki/Menu-Bar) within EuroScope.
 
-The settings file allows the customization of the following:
+You can add more profiles to the settings file or edit the existing profiles by editing this file.
 
-1. Fonts
- * The font used for text that vSMR displays.
- * The font styling/weight, available font weights are: "Regular", "Bold", and "Italic"
- * The font sizes, size1 will be the default size.
+#### Adding a New Profile
 
-2. Filters for when Aircraft should Appear on the SMR
- * The maximum aircraft altitude.
- * The maximum aircraft speed.
+1. Copy all of the data in one of the existing profiles (from the first parenthesis (`{`) before the `"name": "<Profile Name>"` line to the matching closing parenthesis (`}`) of the profile after the `"approach_insets":` section).
+ For example if copying the default profile copy everything from:
+ ```
+    {
+        "name": "Default",
+        "font": {
+            "use_custom_font": true,
+            "font_name": "EuroScope",
+            "weight": "Regular",
+            "sizes": {
+                "one": 11,
+                "two": 12,
+                ...
+ ```
+ until and including:
+ ```
+      ...
+      "approach_insets": {
+            "extended_lines_lenght": 15,
+            "extended_lines_ticks_spacing": 1,
+            "extended_lines_color": {
+                "r": 255,
+                "g": 255,
+                "b": 255
+            },
+            "runway_color": {
+                "r": 0,
+                "g": 0,
+                "b": 0
+            },
+            "background_color": {
+                "r": 127,
+                "g": 122,
+                "b": 122
+            }
+        }
+    }
+ ```
+
+2. Add a comma after the last parenthesis (`}`) in the settings file.
+
+3. Paste the copied data into the very end of the settings file just before the ending square bracket (`]`).
+
+4. Make sure that the last parenthesis (`}`) in the file just before the ending square bracket (`]`) **does not** have a comma after it.
+
+ For example:
+ ```
+    },
+]
+ ```
+ Is wrong - it should be:
+ ```
+    }
+]
+ ```
+
+#### Changing the Settings Values in a Profile
+Within the settings file the settings take the format:
+```
+"<Setting Name>": "<Setting Value>"
+```
+Where `<Setting Name>` denotes an identifier for the setting and the `<Setting Value>` is what the setting is set to. There are also some grouped settings such as the `font` settings where a single setting name contains multiple sub settings. The following section will describe what effect changing each setting value will have on the behavior of the vSMR plugin when the profile whose settings have been changed are loaded.
+
+* `name` - this controls the name of the vSMR profile - this name will be shown within the [menu](https://github.com/pierr3/vSMR/wiki/Menu-Bar) and will load the settings contained within this settings profile when selected.,
+
+
+* `font` - a settings group that controls the properties of the font used by vSMR.
+ * `use_custom_font` - if this is set to `true` the custom font specified within the next options will be used, whereas if it is set to `false` the default font settings will be used instead.
+ * `font_name` - the name of the font that will be used. This can be any font which is installed on your computer.
+ * `weight` - controls the font styling/weight, this can be set to `Regular`, `Bold`, or `Italic`.
+ * `sizes` - a sub-settings group that contains the various font sizes.
+    * `one` - the default font size in (pixels/points/pica/em).(?)
+    * `two` - the next selectable font size in (pixels/points/pica/em).(?)
+    * `three` - the next selectable font size in (pixels/points/pica/em).(?)
+    * `four` - the next selectable font size in (pixels/points/pica/em).(?)
+
+* `filters` - a settings group that controls when aircraft are shown on the SMR screen.
+ * `hide_above_alt` - the maximum altitude (in feet) that aircraft can be at before they do not appear on the SMR screen.
+ * `hide_above_spd` - the maximum speed (in knots) that aircraft can be at before they do not appear on the SMR screen.
+ * `radar_range_nm` - the maximum range (in nautical miles) an aircraft can be from the airport being controlled before they do not appear on the SMR screen.
+ * `night_alpha_setting' - the brightness of the SMR when the `Night Mode` option is selected from the [menu](https://github.com/pierr3/vSMR/wiki/Menu-Bar) as an alpha value when  `255` will be normal brightness and `0` will be completely dark. (?)
+
+* `labels` - a settings group that controls the appearance of aircraft's tags.
+ * `use_aspeed_for_gate` - if this is set to `true` then the assigned speed of an aircraft within EuroScope will be used for the `gate` tag item, otherwise if it is set to `false` the scratchpad string will used for the `gate` tag item instead.
+ * `squawk_error_color` - a sub-settings group defining the colour of the `sqerror` tag item.
+   * `r` - the red value of the RGB colour code from `0` to `255`.
+   * `g` - the green value of the RGB colour code from `0` to `255`.
+   * `b` - the blue value of the RGB colour code from `0` to `255`.
+ * `departure` - a sub-settings group controlling the appearance of the tags of aircraft departing from the airfield that is being controlled.
+  * `two_lines_tag` - if this is set to `true` then the tag will have two lines, whereas if it is set to `false` the tag will only have a single line.
+  * `line1` - any of the available tag items (with multiple tag items separated by a comma and a newline) declared within the square brackets (`[` and `]`) of this setting will be shown on the first line of the tag. Refer to the bottom of the page for the available tag items and their function. 
+  * `line2` - any of the available tag items (with multiple tag items separated by a comma and a newline) declared within the square brackets (`[` and `]`) of this setting will be shown on the second line of the tag. Refer to the bottom of the page for the available tag items and their function. This only needs to be included if the `two_lines_tag` property is set to `true` and otherwise this section should be removed.
+  * `background_colour' - this second sub-settings group defines the background colour of the tag.
+    * `r` - the red value of the RGB colour code from `0` to `255`.
+    * `g` - the green value of the RGB colour code from `0` to `255`.
+    * `b` - the blue value of the RGB colour code from `0` to `255`.
+    * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+  * `background_colour_on_runway' - this second sub-settings group defines the background colour of the tag when a RIMCAS alert has been triggered for the aircraft .
+    * `r` - the red value of the RGB colour code from `0` to `255`.
+    * `g` - the green value of the RGB colour code from `0` to `255`.
+    * `b` - the blue value of the RGB colour code from `0` to `255`.
+    * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+  * `text_color` -  this second sub-settings group defines the colour of the text on the aircraft's tag.
+    * `r` - the red value of the RGB colour code from `0` to `255`.
+    * `g` - the green value of the RGB colour code from `0` to `255`.
+    * `b` - the blue value of the RGB colour code from `0` to `255`.
 
 To be completed...
+
+#### Available Tag Items
+`callsign` - Aircraft callsign with frequency state and communication type.
+`actype` - Aircraft type.
+`sctype` - Aircraft type that changes into squawk error.
+`sqerror` - Squawk error if there is one, or empty if there is not.
+`deprwy` - Departure runway.
+`seprwy` - Departure runway that changes to speed if speed > 25kts.
+`gate` - Gate, from the assigned speed or scratchpad.
+`sate` - Gate, from the assigned speed or scratchpad that changes to speed if speed > 25kts.
+`flightlevel` - Flightlevel/Pressure altitude of the aircraft.
+`gs` - Ground speed of the aircraft.
+`tendency` - Climbing or descending symbol.
+`wake` - Wake turbulence category.
