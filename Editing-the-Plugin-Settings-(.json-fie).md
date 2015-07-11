@@ -116,15 +116,15 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
 To be completed...
 
 #### Available Tag Items
-`callsign` - Aircraft callsign with frequency state and communication type.
-`actype` - Aircraft type.
-`sctype` - Aircraft type that changes into squawk error.
-`sqerror` - Squawk error if there is one, or empty if there is not.
-`deprwy` - Departure runway.
-`seprwy` - Departure runway that changes to speed if speed > 25kts.
-`gate` - Gate, from the assigned speed or scratchpad.
-`sate` - Gate, from the assigned speed or scratchpad that changes to speed if speed > 25kts.
-`flightlevel` - Flightlevel/Pressure altitude of the aircraft.
-`gs` - Ground speed of the aircraft.
-`tendency` - Climbing or descending symbol.
-`wake` - Wake turbulence category.
+* `callsign` - Aircraft callsign with frequency state and communication type.
+* `actype` - Aircraft type.
+* `sctype` - Aircraft type that changes into squawk error.
+* `sqerror` - Squawk error if there is one, or empty if there is not.
+* `deprwy` - Departure runway.
+* `seprwy` - Departure runway that changes to speed if speed > 25kts.
+* `gate` - Gate, from the assigned speed or scratchpad.
+* `sate` - Gate, from the assigned speed or scratchpad that changes to speed if speed > 25kts.
+* `flightlevel` - Flightlevel/Pressure altitude of the aircraft.
+* `gs` - Ground speed of the aircraft.
+* `tendency` - Climbing or descending symbol.
+* `wake` - Wake turbulence category.
