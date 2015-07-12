@@ -86,7 +86,7 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
  * `hide_above_alt` - the maximum altitude (in feet) that aircraft can be at before they do not appear on the SMR screen.
  * `hide_above_spd` - the maximum speed (in knots) that aircraft can be at before they do not appear on the SMR screen.
  * `radar_range_nm` - the maximum range (in nautical miles) an aircraft can be from the airport being controlled before they do not appear on the SMR screen. 30 nm is a realistic value for an SMR.
- * `night_alpha_setting' - the brightness of the SMR when the `Night Mode` option is selected from the [menu](https://github.com/pierr3/vSMR/wiki/Menu-Bar) as an alpha value when `255` will be normal brightness and `0` will be completely dark.
+ * `night_alpha_setting` - the brightness of the SMR when the `Night Mode` option is selected from the [menu](https://github.com/pierr3/vSMR/wiki/Menu-Bar) as an alpha value when `255` will be normal brightness and `0` will be completely dark.
 
 * `labels` - a settings group that controls the appearance of aircraft's tags.
  * `use_aspeed_for_gate` - if this is set to `true` then the assigned speed of an aircraft within EuroScope will be used for the `gate` tag item, otherwise if it is set to `false` the scratchpad string will used for the `gate` tag item instead.
