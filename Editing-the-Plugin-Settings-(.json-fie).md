@@ -73,20 +73,20 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
 
 
 * `font` - a settings group that controls the properties of the font used by vSMR.
- * `use_custom_font` - if this is set to `true` the custom font specified within the next options will be used, whereas if it is set to `false` the default font settings will be used instead.
+ * `use_custom_font` - if this is set to `true` the custom font specified within the next options will be used, whereas if it is set to `false` the default font settings will be used instead. It is recommended that you do set this to true even if you don't have a custom font and use as a font `EuroScope` and as a weight `Regular`.
  * `font_name` - the name of the font that will be used. This can be any font which is installed on your computer.
  * `weight` - controls the font styling/weight, this can be set to `Regular`, `Bold`, or `Italic`.
  * `sizes` - a sub-settings group that contains the various font sizes.
-    * `one` - the default font size in (pixels/points/pica/em).(?)
-    * `two` - the next selectable font size in (pixels/points/pica/em).(?)
-    * `three` - the next selectable font size in (pixels/points/pica/em).(?)
-    * `four` - the next selectable font size in (pixels/points/pica/em).(?)
+    * `one` - the default font size in pixels.
+    * `two` - the next selectable font size in pixels.
+    * `three` - the next selectable font size in pixels.
+    * `four` - the next selectable font size in pixels.
 
 * `filters` - a settings group that controls when aircraft are shown on the SMR screen.
  * `hide_above_alt` - the maximum altitude (in feet) that aircraft can be at before they do not appear on the SMR screen.
  * `hide_above_spd` - the maximum speed (in knots) that aircraft can be at before they do not appear on the SMR screen.
- * `radar_range_nm` - the maximum range (in nautical miles) an aircraft can be from the airport being controlled before they do not appear on the SMR screen.
- * `night_alpha_setting' - the brightness of the SMR when the `Night Mode` option is selected from the [menu](https://github.com/pierr3/vSMR/wiki/Menu-Bar) as an alpha value when  `255` will be normal brightness and `0` will be completely dark. (?)
+ * `radar_range_nm` - the maximum range (in nautical miles) an aircraft can be from the airport being controlled before they do not appear on the SMR screen. 30 nm is a realistic value for an SMR.
+ * `night_alpha_setting' - the brightness of the SMR when the `Night Mode` option is selected from the [menu](https://github.com/pierr3/vSMR/wiki/Menu-Bar) as an alpha value when `255` will be normal brightness and `0` will be completely dark.
 
 * `labels` - a settings group that controls the appearance of aircraft's tags.
  * `use_aspeed_for_gate` - if this is set to `true` then the assigned speed of an aircraft within EuroScope will be used for the `gate` tag item, otherwise if it is set to `false` the scratchpad string will used for the `gate` tag item instead.
@@ -97,13 +97,13 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
  * `departure` - a sub-settings group controlling the appearance of the tags of aircraft departing from the airfield that is being controlled.
   * `two_lines_tag` - if this is set to `true` then the tag will have two lines, whereas if it is set to `false` the tag will only have a single line.
   * `line1` - any of the available tag items (with multiple tag items separated by a comma and a newline) declared within the square brackets (`[` and `]`) of this setting will be shown on the first line of the tag. Refer to the bottom of the page for the available tag items and their function. 
-  * `line2` - any of the available tag items (with multiple tag items separated by a comma and a newline) declared within the square brackets (`[` and `]`) of this setting will be shown on the second line of the tag. Refer to the bottom of the page for the available tag items and their function. This only needs to be included if the `two_lines_tag` property is set to `true` and otherwise this section should be removed.
+  * `line2` - any of the available tag items (with multiple tag items separated by a comma and a newline) declared within the square brackets (`[` and `]`) of this setting will be shown on the second line of the tag. Refer to the bottom of the page for the available tag items and their function. This will be ignored if the `two_lines_tag` property is set to `true`.
   * `background_colour' - this second sub-settings group defines the background colour of the tag.
     * `r` - the red value of the RGB colour code from `0` to `255`.
     * `g` - the green value of the RGB colour code from `0` to `255`.
     * `b` - the blue value of the RGB colour code from `0` to `255`.
     * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
-  * `background_colour_on_runway' - this second sub-settings group defines the background colour of the tag when a RIMCAS alert has been triggered for the aircraft .
+  * `background_colour_on_runway' - this second sub-settings group defines the background colour of the tag when an aircraft enters a runway monitored by RIMCAS (without an alert).
     * `r` - the red value of the RGB colour code from `0` to `255`.
     * `g` - the green value of the RGB colour code from `0` to `255`.
     * `b` - the blue value of the RGB colour code from `0` to `255`.
@@ -113,6 +113,7 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
     * `g` - the green value of the RGB colour code from `0` to `255`.
     * `b` - the blue value of the RGB colour code from `0` to `255`.
 
+Once you are finished with your settings, validate your file here before using it in the plugin: [jsonlint.com](http://jsonlint.com)
 To be completed...
 
 #### Available Tag Items
