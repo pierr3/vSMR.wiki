@@ -149,9 +149,9 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
       * `g` - the green value of the RGB colour code from `0` to `255`.
       * `b` - the blue value of the RGB colour code from `0` to `255`.
  * `rimcas` - a sub-settings group controlling the settings of the [RIMCAS](https://github.com/pierr3/vSMR/wiki/RIMCAS) system.
-    * `rimcas_label_only` - (?).
-    * `use_red_symbol_for_emergencies` - (?).
-    * `short_timer` - if this is set to `true` then the timer that shows the time until an arriving aircraft touches down will start showing aircraft when they are 60 seconds from touchdown, whereas if it is set to `false` then aircraft will first be shown when they are 120 seconds from touchdown. It is generally better to use the longer timer if the runway at the airport being controlled handles both arrivals and departures and the shorter timer if the runway only handles arrivals.
+    * `rimcas_label_only` - If set to true, when a RIMCAS alert triggers, a third line with the color of the stage will appear above the tag with the word "ALERT", if set to false, then the background color of the tag will change.
+    * `use_red_symbol_for_emergencies` - If set to true, an aircraft squawking 7700 will have its leader line and symbol in red instead of white.
+    * `short_timer` - if this is set to `true` then the timer that shows the time until an arriving aircraft touches down will start showing aircraft when they are 60 seconds from touchdown, whereas if it is set to `false` then aircraft will first be shown when they are 120 seconds from touchdown. It is generally better to use the longer timer if the runway at the airport being controlled handles both arrivals and departures on the same runway and the shorter timer if the runway only handles arrivals.
     * `rimcas_stage_two_speed_threshold` - if the speed of an aircraft is greater than the speed defined here (in knots) then stage two of the RIMCAS system will activate.
     * `background_color_stage_one` - this second sub-settings group defines the colour of the background of an aircraft's tag when the RIMCAS stage one warning has activated for that aircraft.
        * `r` - the red value of the RGB colour code from `0` to `255`.
