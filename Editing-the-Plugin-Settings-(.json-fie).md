@@ -98,12 +98,12 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
     * `two_lines_tag` - if this is set to `true` then the tag will have two lines, whereas if it is set to `false` the tag will only have a single line.
     * `line1` - any of the available tag items (with multiple tag items separated by a comma and a newline) declared within the square brackets (`[` and `]`) of this setting will be shown on the first line of the tag. Refer to the bottom of the page for the available tag items and their function. 
     * `line2` - any of the available tag items (with multiple tag items separated by a comma and a newline) declared within the square brackets (`[` and `]`) of this setting will be shown on the second line of the tag. Refer to the bottom of the page for the available tag items and their function. This will be ignored if the `two_lines_tag` property is set to `false`.
-    * `background_colour' - this second sub-settings group defines the background colour of the tag.
+    * `background_colour` - this second sub-settings group defines the background colour of the tag.
       * `r` - the red value of the RGB colour code from `0` to `255`.
       * `g` - the green value of the RGB colour code from `0` to `255`.
       * `b` - the blue value of the RGB colour code from `0` to `255`.
       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
-    * `background_colour_on_runway' - this second sub-settings group defines the background colour of the tag when an aircraft enters a runway monitored by RIMCAS (without an alert).
+    * `background_colour_on_runway` - this second sub-settings group defines the background colour of the tag when an aircraft enters a runway monitored by RIMCAS (without an alert).
       * `r` - the red value of the RGB colour code from `0` to `255`.
       * `g` - the green value of the RGB colour code from `0` to `255`.
       * `b` - the blue value of the RGB colour code from `0` to `255`.
@@ -116,12 +116,12 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
     * `two_lines_tag` - if this is set to `true` then the tag will have two lines, whereas if it is set to `false` the tag will only have a single line.
     * `line1` - any of the available tag items (with multiple tag items separated by a comma and a newline) declared within the square brackets (`[` and `]`) of this setting will be shown on the first line of the tag. Refer to the bottom of the page for the available tag items and their function. 
     * `line2` - any of the available tag items (with multiple tag items separated by a comma and a newline) declared within the square brackets (`[` and `]`) of this setting will be shown on the second line of the tag. Refer to the bottom of the page for the available tag items and their function. This will be ignored if the `two_lines_tag` property is set to `false`.
-    * `background_colour' - this second sub-settings group defines the background colour of the tag.
+    * `background_colour` - this second sub-settings group defines the background colour of the tag.
       * `r` - the red value of the RGB colour code from `0` to `255`.
       * `g` - the green value of the RGB colour code from `0` to `255`.
       * `b` - the blue value of the RGB colour code from `0` to `255`.
       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
-    * `background_colour_on_runway' - this second sub-settings group defines the background colour of the tag when an aircraft enters a runway monitored by RIMCAS (without an alert).
+    * `background_colour_on_runway` - this second sub-settings group defines the background colour of the tag when an aircraft enters a runway monitored by RIMCAS (without an alert).
       * `r` - the red value of the RGB colour code from `0` to `255`.
       * `g` - the green value of the RGB colour code from `0` to `255`.
       * `b` - the blue value of the RGB colour code from `0` to `255`.
@@ -134,12 +134,12 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
     * `two_lines_tag` - if this is set to `true` then the tag will have two lines, whereas if it is set to `false` the tag will only have a single line.
     * `line1` - any of the available tag items (with multiple tag items separated by a comma and a newline) declared within the square brackets (`[` and `]`) of this setting will be shown on the first line of the tag. Refer to the bottom of the page for the available tag items and their function. 
     * `line2` - any of the available tag items (with multiple tag items separated by a comma and a newline) declared within the square brackets (`[` and `]`) of this setting will be shown on the second line of the tag. Refer to the bottom of the page for the available tag items and their function. This will be ignored if the `two_lines_tag` property is set to `false`.
-    * `background_colour' - this second sub-settings group defines the background colour of the tag.
+    * `background_colour` - this second sub-settings group defines the background colour of the tag.
       * `r` - the red value of the RGB colour code from `0` to `255`.
       * `g` - the green value of the RGB colour code from `0` to `255`.
       * `b` - the blue value of the RGB colour code from `0` to `255`.
       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
-    * `background_colour_on_runway' - this second sub-settings group defines the background colour of the tag when an aircraft enters a runway monitored by RIMCAS (without an alert).
+    * `background_colour_on_runway` - this second sub-settings group defines the background colour of the tag when an aircraft enters a runway monitored by RIMCAS (without an alert).
       * `r` - the red value of the RGB colour code from `0` to `255`.
       * `g` - the green value of the RGB colour code from `0` to `255`.
       * `b` - the blue value of the RGB colour code from `0` to `255`.
@@ -153,12 +153,12 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
     * `use_red_symbol_for_emergencies` - (?).
     * `short_timer` - if this is set to `true` then the timer that shows the time until an arriving aircraft touches down will start showing aircraft when they are 60 seconds from touchdown, whereas if it is set to `false` then aircraft will first be shown when they are 120 seconds from touchdown. It is generally better to use the longer timer if the runway at the airport being controlled handles both arrivals and departures and the shorter timer if the runway only handles arrivals.
     * `rimcas_stage_two_speed_threshold` - if the speed of an aircraft is greater than the speed defined here (in knots) then stage two of the RIMCAS system will activate.
-    * `background_color_stage_one' - this second sub-settings group defines the colour of the background of an aircraft's tag when the RIMCAS stage one warning has activated for that aircraft.
+    * `background_color_stage_one` - this second sub-settings group defines the colour of the background of an aircraft's tag when the RIMCAS stage one warning has activated for that aircraft.
        * `r` - the red value of the RGB colour code from `0` to `255`.
        * `g` - the green value of the RGB colour code from `0` to `255`.
        * `b` - the blue value of the RGB colour code from `0` to `255`.
        * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
-    * `background_color_stage_two' - this second sub-settings group defines the colour of the background of an aircraft's tag when the RIMCAS stage two warning has activated for that aircraft.
+    * `background_color_stage_two` - this second sub-settings group defines the colour of the background of an aircraft's tag when the RIMCAS stage two warning has activated for that aircraft.
        * `r` - the red value of the RGB colour code from `0` to `255`.
        * `g` - the green value of the RGB colour code from `0` to `255`.
        * `b` - the blue value of the RGB colour code from `0` to `255`.
