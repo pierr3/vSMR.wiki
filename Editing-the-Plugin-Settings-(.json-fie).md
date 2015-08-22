@@ -163,9 +163,49 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
        * `g` - the green value of the RGB colour code from `0` to `255`.
        * `b` - the blue value of the RGB colour code from `0` to `255`.
        * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+ * `targets` - a sub-settings group controlling the appearance of the aircraft target symbols.
+    * `use_pro_mode` - if this is set to `true` then the professional simulation mode for correlating aircraft primary targets to flightplan data is enabled, whereas if it is set to `false` then this is disabled and aircraft are always correlated to the correct flightplan data. Please note this feature has not yet been implemented.
+    * `show_primary_target` - if this is set to `true` then the primary radar response target is displayed to the user (this is a yellow aircraft symbol by default), whereas if this setting is set to `false` (?).
+    * `target_color` - this second sub-settings group defines the colour of the primary radar response aircraft target symbol.
+       * `r` - the red value of the RGB colour code from `0` to `255`.
+       * `g` - the green value of the RGB colour code from `0` to `255`.
+       * `b` - the blue value of the RGB colour code from `0` to `255`.
+       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+    * `history_one_color` - this second sub-settings group defines the colour of the first history trail symbol of a primary radar response aircraft target.
+       * `r` - the red value of the RGB colour code from `0` to `255`.
+       * `g` - the green value of the RGB colour code from `0` to `255`.
+       * `b` - the blue value of the RGB colour code from `0` to `255`.
+       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+    * `history_two_color` - this second sub-settings group defines the colour of the second history trail symbol of a primary radar response aircraft target.
+       * `r` - the red value of the RGB colour code from `0` to `255`.
+       * `g` - the green value of the RGB colour code from `0` to `255`.
+       * `b` - the blue value of the RGB colour code from `0` to `255`.
+       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+    * `history_three_color` - this second sub-settings group defines the colour of the third history trail symbol of a primary radar response aircraft target.
+       * `r` - the red value of the RGB colour code from `0` to `255`.
+       * `g` - the green value of the RGB colour code from `0` to `255`.
+       * `b` - the blue value of the RGB colour code from `0` to `255`.
+       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+ * `approach_insets` -  a sub-settings group controlling the appearance of the [approach inset windows](https://github.com/pierr3/vSMR/wiki/Approach-window).
+    * `extended_lines_lenght` - the length, in nautical miles, of the extended centerlines from each active runway on the approach inset display.
+    * `extended_lines_ticks_spacing` - the distance interval, in nautical miles, between each perpendicular 'tick' on the extended centerline from each active runway on the approach inset display.
+    * `extended_lines_color` - this second sub-settings group defines the colour of the extended centerlines from each active runway on the approach inset display.
+       * `r` - the red value of the RGB colour code from `0` to `255`.
+       * `g` - the green value of the RGB colour code from `0` to `255`.
+       * `b` - the blue value of the RGB colour code from `0` to `255`.
+       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+    * `runway_color` - this second sub-settings group defines the colour of the runways shown on the approach inset display.
+       * `r` - the red value of the RGB colour code from `0` to `255`.
+       * `g` - the green value of the RGB colour code from `0` to `255`.
+       * `b` - the blue value of the RGB colour code from `0` to `255`.
+       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+    * `background_color` - this second sub-settings group defines the background colour of the the approach inset display.
+       * `r` - the red value of the RGB colour code from `0` to `255`.
+       * `g` - the green value of the RGB colour code from `0` to `255`.
+       * `b` - the blue value of the RGB colour code from `0` to `255`.
+       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
 
-Once you are finished with your settings, validate your file here before using it in the plugin: [jsonlint.com](http://jsonlint.com)
-To be completed...
+Once you are finished changing your settings, validate your file using this website before using it with the plugin: [jsonlint.com](http://jsonlint.com).
 
 #### Available Tag Items
 * `callsign` - Aircraft callsign with frequency state and communication type.
