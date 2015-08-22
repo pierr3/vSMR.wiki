@@ -148,62 +148,62 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
       * `r` - the red value of the RGB colour code from `0` to `255`.
       * `g` - the green value of the RGB colour code from `0` to `255`.
       * `b` - the blue value of the RGB colour code from `0` to `255`.
- * `rimcas` - a sub-settings group controlling the settings of the [RIMCAS](https://github.com/pierr3/vSMR/wiki/RIMCAS) system.
-    * `rimcas_label_only` - If set to true, when a RIMCAS alert triggers, a third line with the color of the stage will appear above the tag with the word "ALERT", if set to false, then the background color of the tag will change.
-    * `use_red_symbol_for_emergencies` - If set to true, an aircraft squawking 7700 will have its leader line and symbol in red instead of white.
-    * `short_timer` - if this is set to `true` then the timer that shows the time until an arriving aircraft touches down will start showing aircraft when they are 60 seconds from touchdown, whereas if it is set to `false` then aircraft will first be shown when they are 120 seconds from touchdown. It is generally better to use the longer timer if the runway at the airport being controlled handles both arrivals and departures on the same runway and the shorter timer if the runway only handles arrivals.
-    * `rimcas_stage_two_speed_threshold` - if the speed of an aircraft is greater than the speed defined here (in knots) then stage two of the RIMCAS system will activate.
-    * `background_color_stage_one` - this second sub-settings group defines the colour of the background of an aircraft's tag when the RIMCAS stage one warning has activated for that aircraft.
-       * `r` - the red value of the RGB colour code from `0` to `255`.
-       * `g` - the green value of the RGB colour code from `0` to `255`.
-       * `b` - the blue value of the RGB colour code from `0` to `255`.
-       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
-    * `background_color_stage_two` - this second sub-settings group defines the colour of the background of an aircraft's tag when the RIMCAS stage two warning has activated for that aircraft.
-       * `r` - the red value of the RGB colour code from `0` to `255`.
-       * `g` - the green value of the RGB colour code from `0` to `255`.
-       * `b` - the blue value of the RGB colour code from `0` to `255`.
-       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
- * `targets` - a sub-settings group controlling the appearance of the aircraft target symbols.
-    * `use_pro_mode` - if this is set to `true` then the professional simulation mode for correlating aircraft primary targets to flightplan data is enabled, whereas if it is set to `false` then this is disabled and aircraft are always correlated to the correct flightplan data. Please note this feature has not yet been implemented.
-    * `show_primary_target` - if this is set to `true` then the primary radar response target is displayed to the user (this is a yellow aircraft symbol by default), whereas if this setting is set to `false` (?).
-    * `target_color` - this second sub-settings group defines the colour of the primary radar response aircraft target symbol.
-       * `r` - the red value of the RGB colour code from `0` to `255`.
-       * `g` - the green value of the RGB colour code from `0` to `255`.
-       * `b` - the blue value of the RGB colour code from `0` to `255`.
-       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
-    * `history_one_color` - this second sub-settings group defines the colour of the first history trail symbol of a primary radar response aircraft target.
-       * `r` - the red value of the RGB colour code from `0` to `255`.
-       * `g` - the green value of the RGB colour code from `0` to `255`.
-       * `b` - the blue value of the RGB colour code from `0` to `255`.
-       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
-    * `history_two_color` - this second sub-settings group defines the colour of the second history trail symbol of a primary radar response aircraft target.
-       * `r` - the red value of the RGB colour code from `0` to `255`.
-       * `g` - the green value of the RGB colour code from `0` to `255`.
-       * `b` - the blue value of the RGB colour code from `0` to `255`.
-       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
-    * `history_three_color` - this second sub-settings group defines the colour of the third history trail symbol of a primary radar response aircraft target.
-       * `r` - the red value of the RGB colour code from `0` to `255`.
-       * `g` - the green value of the RGB colour code from `0` to `255`.
-       * `b` - the blue value of the RGB colour code from `0` to `255`.
-       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
- * `approach_insets` -  a sub-settings group controlling the appearance of the [approach inset windows](https://github.com/pierr3/vSMR/wiki/Approach-window).
-    * `extended_lines_lenght` - the length, in nautical miles, of the extended centerlines from each active runway on the approach inset display.
-    * `extended_lines_ticks_spacing` - the distance interval, in nautical miles, between each perpendicular 'tick' on the extended centerline from each active runway on the approach inset display.
-    * `extended_lines_color` - this second sub-settings group defines the colour of the extended centerlines from each active runway on the approach inset display.
-       * `r` - the red value of the RGB colour code from `0` to `255`.
-       * `g` - the green value of the RGB colour code from `0` to `255`.
-       * `b` - the blue value of the RGB colour code from `0` to `255`.
-       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
-    * `runway_color` - this second sub-settings group defines the colour of the runways shown on the approach inset display.
-       * `r` - the red value of the RGB colour code from `0` to `255`.
-       * `g` - the green value of the RGB colour code from `0` to `255`.
-       * `b` - the blue value of the RGB colour code from `0` to `255`.
-       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
-    * `background_color` - this second sub-settings group defines the background colour of the the approach inset display.
-       * `r` - the red value of the RGB colour code from `0` to `255`.
-       * `g` - the green value of the RGB colour code from `0` to `255`.
-       * `b` - the blue value of the RGB colour code from `0` to `255`.
-       * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+* `rimcas` - a sub-settings group controlling the settings of the [RIMCAS](https://github.com/pierr3/vSMR/wiki/RIMCAS) system.
+ * `rimcas_label_only` - If set to true, when a RIMCAS alert triggers, a third line with the color of the stage will appear above the tag with the word "ALERT", if set to false, then the background color of the tag will change.
+ * `use_red_symbol_for_emergencies` - If set to true, an aircraft squawking 7700 will have its leader line and symbol in red instead of white.
+ * `short_timer` - if this is set to `true` then the timer that shows the time until an arriving aircraft touches down will start showing aircraft when they are 60 seconds from touchdown, whereas if it is set to `false` then aircraft will first be shown when they are 120 seconds from touchdown. It is generally better to use the longer timer if the runway at the airport being controlled handles both arrivals and departures on the same runway and the shorter timer if the runway only handles arrivals.
+ * `rimcas_stage_two_speed_threshold` - if the speed of an aircraft is greater than the speed defined here (in knots) then stage two of the RIMCAS system will activate.
+ * `background_color_stage_one` - this second sub-settings group defines the colour of the background of an aircraft's tag when the RIMCAS stage one warning has activated for that aircraft.
+    * `r` - the red value of the RGB colour code from `0` to `255`.
+    * `g` - the green value of the RGB colour code from `0` to `255`.
+    * `b` - the blue value of the RGB colour code from `0` to `255`.
+    * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+ * `background_color_stage_two` - this second sub-settings group defines the colour of the background of an aircraft's tag when the RIMCAS stage two warning has activated for that aircraft.
+    * `r` - the red value of the RGB colour code from `0` to `255`.
+    * `g` - the green value of the RGB colour code from `0` to `255`.
+    * `b` - the blue value of the RGB colour code from `0` to `255`.
+    * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+* `targets` - a sub-settings group controlling the appearance of the aircraft target symbols.
+ * `use_pro_mode` - if this is set to `true` then the professional simulation mode for correlating aircraft primary targets to flightplan data is enabled, whereas if it is set to `false` then this is disabled and aircraft are always correlated to the correct flightplan data. Please note this feature has not yet been implemented.
+ * `show_primary_target` - if this is set to `true` then the primary radar response aircraft target symbol is displayed to the user (this is a yellow aircraft symbol by default), whereas if this setting is set to `false` then this is not shown.
+ * `target_color` - this second sub-settings group defines the colour of the primary radar response aircraft target symbol.
+    * `r` - the red value of the RGB colour code from `0` to `255`.
+    * `g` - the green value of the RGB colour code from `0` to `255`.
+    * `b` - the blue value of the RGB colour code from `0` to `255`.
+    * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+ * `history_one_color` - this second sub-settings group defines the colour of the first history trail symbol of a primary radar response aircraft target.
+    * `r` - the red value of the RGB colour code from `0` to `255`.
+    * `g` - the green value of the RGB colour code from `0` to `255`.
+    * `b` - the blue value of the RGB colour code from `0` to `255`.
+    * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+ * `history_two_color` - this second sub-settings group defines the colour of the second history trail symbol of a primary radar response aircraft target.
+    * `r` - the red value of the RGB colour code from `0` to `255`.
+    * `g` - the green value of the RGB colour code from `0` to `255`.
+    * `b` - the blue value of the RGB colour code from `0` to `255`.
+    * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+ * `history_three_color` - this second sub-settings group defines the colour of the third history trail symbol of a primary radar response aircraft target.
+    * `r` - the red value of the RGB colour code from `0` to `255`.
+    * `g` - the green value of the RGB colour code from `0` to `255`.
+    * `b` - the blue value of the RGB colour code from `0` to `255`.
+    * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+* `approach_insets` -  a sub-settings group controlling the appearance of the [approach inset windows](https://github.com/pierr3/vSMR/wiki/Approach-window).
+ * `extended_lines_lenght` - the length, in nautical miles, of the extended centerlines from each active runway on the approach inset display.
+ * `extended_lines_ticks_spacing` - the distance interval, in nautical miles, between each perpendicular 'tick' on the extended centerline from each active runway on the approach inset display.
+ * `extended_lines_color` - this second sub-settings group defines the colour of the extended centerlines from each active runway on the approach inset display.
+    * `r` - the red value of the RGB colour code from `0` to `255`.
+    * `g` - the green value of the RGB colour code from `0` to `255`.
+    * `b` - the blue value of the RGB colour code from `0` to `255`.
+    * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+ * `runway_color` - this second sub-settings group defines the colour of the runways shown on the approach inset display.
+    * `r` - the red value of the RGB colour code from `0` to `255`.
+    * `g` - the green value of the RGB colour code from `0` to `255`.
+    * `b` - the blue value of the RGB colour code from `0` to `255`.
+    * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+ * `background_color` - this second sub-settings group defines the background colour of the the approach inset display.
+    * `r` - the red value of the RGB colour code from `0` to `255`.
+    * `g` - the green value of the RGB colour code from `0` to `255`.
+    * `b` - the blue value of the RGB colour code from `0` to `255`.
+    * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
 
 Once you are finished changing your settings, validate your file using this website before using it with the plugin: [jsonlint.com](http://jsonlint.com).
 
