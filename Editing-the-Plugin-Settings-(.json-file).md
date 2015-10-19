@@ -73,7 +73,6 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
 
 * `name` - this controls the name of the vSMR profile - this name will be shown within the [menu](https://github.com/pierr3/vSMR/wiki/Menu-Bar) and will load the settings contained within this settings profile when selected.,
 
-
 * `font` - a settings group that controls the properties of the font used by vSMR.
  * `use_custom_font` - if this is set to `true` the custom font specified within the next options will be used, whereas if it is set to `false` the default font settings will be used instead. It is recommended that you do set this to true even if you don't have a custom font and use as a font `EuroScope` and as a weight `Regular`.
  * `font_name` - the name of the font that will be used. This can be any font which is installed on your computer.
@@ -138,6 +137,7 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
       * `b` - the blue value of the RGB colour code from `0` to `255`.
  * `airborne` - a sub-settings group controlling the appearance of the tags of aircraft currently in the air.
     * `two_lines_tag` - if this is set to `true` then the tag will have two lines, whereas if it is set to `false` the tag will only have a single line.
+    * `use_departure_arrival_coloring` - if this is set to `false` then the colour of any airborne aircraft's tag will be set by the settings defined in this section, otherwise - if it is set to `true` - then either the arrival or departure tag colour settings will be used (depending on the aircraft's filed flightplan).
     * `line1` - any of the available tag items (with multiple tag items separated by a comma and a newline) declared within the square brackets (`[` and `]`) of this setting will be shown on the first line of the tag. Refer to the bottom of the page for the available tag items and their function. 
     * `line2` - any of the available tag items (with multiple tag items separated by a comma and a newline) declared within the square brackets (`[` and `]`) of this setting will be shown on the second line of the tag. Refer to the bottom of the page for the available tag items and their function. This will be ignored if the `two_lines_tag` property is set to `false`.
     * `background_colour` - this second sub-settings group defines the background colour of the tag.
@@ -188,6 +188,7 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
     * `g` - the green value of the RGB colour code from `0` to `255`.
     * `b` - the blue value of the RGB colour code from `0` to `255`.
     * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+
 * `targets` - a sub-settings group controlling the appearance of the aircraft target symbols.
  * `show_primary_target` - if this is set to `true` then the primary radar response aircraft target symbol is displayed to the user (this is a yellow aircraft symbol by default), whereas if this setting is set to `false` then this is not shown.
  * `target_color` - this second sub-settings group defines the colour of the primary radar response aircraft target symbol.
@@ -210,6 +211,7 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
     * `g` - the green value of the RGB colour code from `0` to `255`.
     * `b` - the blue value of the RGB colour code from `0` to `255`.
     * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
+
 * `approach_insets` -  a sub-settings group controlling the appearance of the [approach inset windows](https://github.com/pierr3/vSMR/wiki/Approach-window).
  * `extended_lines_length` - the length, in nautical miles, of the extended centerlines from each active runway on the approach inset display.
  * `extended_lines_ticks_spacing` - the distance interval, in nautical miles, between each perpendicular 'tick' on the extended centerline from each active runway on the approach inset display.
