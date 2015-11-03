@@ -6,7 +6,7 @@ RIMCAS will change conflicting aircraft tag colour to the colour defined in the 
 
 To use RIMCAS:
 * In the Alerts Menu **->** Conflict Alert ARR, select all the runways that should be monitored by RIMCAS for arrivals (meaning all arrival runways aircraft arrive on).
-* In the RIMCAS Menu **->** Conflict Alert DEP, select all the runways that should be monitored by RIMCAS for departures (all runways that aircraft depart on).
+* In the Alerts Menu **->** Conflict Alert DEP, select all the runways that should be monitored by RIMCAS for departures (all runways that aircraft depart on).
 
   These runways should normally be automatically set by your selections in the EuroScope Active airport/runway selector dialog.
 
