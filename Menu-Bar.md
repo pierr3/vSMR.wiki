@@ -30,7 +30,7 @@
 
   ![Alerts Menu](https://w50.co.uk/images/vSMR/Menu%20Bar/Alerts.PNG)
   * Conflict Alert ARR: Allows the selection of runways that RIMCAS should monitor for arrivals.
-  * Conflict Alert DEP: Allows the selection of runways that RIMCAS should monitor for incursions.
+  * Conflict Alert DEP: Allows the selection of runways that RIMCAS should monitor for departures.
   * Closed Runways: Allows the selection of runways that RIMCAS should close (meaning no traffic onto the runway).
   * Visibility: Allows the toggling between using low visibility holding points or normal visibility holding points for RIMCAS alerts.
   * See the [RIMCAS page](https://github.com/pierr3/vSMR/wiki/RIMCAS) for more info.
