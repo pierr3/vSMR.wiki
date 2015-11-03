@@ -234,16 +234,19 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
 Once you are finished changing your settings, validate your file using this website before using it with the plugin: [jsonlint.com](http://jsonlint.com).
 
 #### Available Tag Items
-* `callsign` - Aircraft callsign with frequency state and communication type.
 * `actype` - Aircraft type.
-* `sctype` - Aircraft type that changes into squawk error.
-* `sqerror` - Squawk error if there is one, or empty if there is not.
-* `systemid` - The automatically generated system ID for the aircraft.
+* `callsign` - Aircraft callsign with frequency state and communication type.
+* `dep` - The SID assigned to the aircraft (not yet implemented in the public release).  
 * `deprwy` - Departure runway.
-* `seprwy` - Departure runway that changes to speed if speed > 25kts.
-* `gate` - Gate, from the assigned speed or scratchpad.
-* `sate` - Gate, from the assigned speed or scratchpad that changes to speed if speed > 25kts.
 * `flightlevel` - Flightlevel/Pressure altitude of the aircraft.
+* `gate` - Gate, from the assigned speed or scratchpad.
 * `gs` - Ground speed of the aircraft.
+* `sate` - Gate, from the assigned speed or scratchpad that changes to speed if speed > 25kts.
+* `sctype` - Aircraft type that changes into squawk error.
+* `sdep` - A short version of the SID assigned to the aircraft (not yet implemented in the public release).
+* `seprwy` - Departure runway that changes to speed if speed > 25kts.
+* `sqerror` - Squawk error if there is one, or empty if there is not.
+* `ssr` - the current squawk of the aircraft (not yet implemented in the public release).
+* `systemid` - The automatically generated system ID for the aircraft (not yet implemented in the public release).
 * `tendency` - Climbing or descending symbol.
 * `wake` - Wake turbulence category.
