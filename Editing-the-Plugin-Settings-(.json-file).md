@@ -236,14 +236,14 @@ Once you are finished changing your settings, validate your file using this webs
 #### Available Tag Items
 * `actype` - Aircraft type.
 * `callsign` - Aircraft callsign with frequency state and communication type.
-* `dep` - The SID assigned to the aircraft (not yet implemented in the public release).  
+* `sid` - The SID assigned to the aircraft (not yet implemented in the public release).  
 * `deprwy` - Departure runway.
 * `flightlevel` - Flightlevel/Pressure altitude of the aircraft.
 * `gate` - Gate, from the assigned speed or scratchpad.
 * `gs` - Ground speed of the aircraft.
 * `sate` - Gate, from the assigned speed or scratchpad that changes to speed if speed > 25kts.
 * `sctype` - Aircraft type that changes into squawk error.
-* `sdep` - A short version of the SID assigned to the aircraft (not yet implemented in the public release).
+* `ssid` - A short version of the SID assigned to the aircraft (not yet implemented in the public release).
 * `seprwy` - Departure runway that changes to speed if speed > 25kts.
 * `sqerror` - Squawk error if there is one, or empty if there is not.
 * `ssr` - the current squawk of the aircraft (not yet implemented in the public release).
