@@ -69,7 +69,7 @@ Within the settings file the settings take the format:
 ```
 Where `<Setting Name>` denotes an identifier for the setting and the `<Setting Value>` is what the setting is set to. There are also some grouped settings such as the `font` settings where a single setting name contains multiple sub settings. The following section will describe what effect changing each setting value will have on the behavior of the vSMR plugin when the profile whose settings have been changed are loaded.
 
-**Please note that the `pro_mode` and `uncorrelated` settings sections are currently not operational in the current vSMR public release version and are included for reference only.**
+**Please note that the `pro_mode` and `uncorrelated` settings sections are currently not operational in the current vSMR public release beta version and are included for reference only. Some other settings may also not be operation in the public beta version and are shown in italics to highlight this.**
 
 * `name` - this controls the name of the vSMR profile - this name will be shown within the profiles selection box in the [Menu](https://github.com/pierr3/vSMR/wiki/Menu-Bar) and will load the settings contained within this settings profile when selected.,
 
@@ -88,12 +88,14 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
  * `hide_above_spd` - the maximum speed (in knots) that aircraft can be at before they do not appear on the SMR screen.
  * `radar_range_nm` - the maximum range (in nautical miles) an aircraft can be from the airport being controlled before they do not appear on the SMR screen. 30 nm is a realistic value for an SMR.
  * `night_alpha_setting` - the brightness of the SMR when the `Night Mode` option is selected from the [Menu](https://github.com/pierr3/vSMR/wiki/Menu-Bar) as an alpha value when `255` will be normal brightness and `0` will be completely dark.
- * `pro_mode` - a settings group controlling the [Professional Simulation Mode](https://github.com/pierr3/vSMR/wiki/Profesional-Simulation-Mode) settings.
-    * `enable` - if this is set to `true` then the professional simulation mode for correlating aircraft primary targets to flightplan data is enabled, whereas if it is set to `false` then this is disabled and aircraft are always correlated to the correct flightplan data.
-    * `accept_pilot_squawk` - if this is set to `true` then any aircraft that are squawking a code not listed in the `do_not_autocorrelate_squawks` will be automatically correlated to their correct flight data, otherwise if it is set to `false` this does not occur and any aircraft not squawking a controller assigned code will be treated as uncorrelated.
-    * `do_not_autocorrelate_squawks` - if an aircraft is squawking a squawk code in this list and has not been assigned it by a controller then their flight data will not automatically be correlated to their target. This list is enclosed in square brackets (`[` and `]`) and each squawk in the list should be enclosed by quotation marks and separated from the next squawk by a comma e.g. `["2000", "2200", "1200"]`.
+ * _`pro_mode` - a settings group controlling the [Professional Simulation Mode](https://github.com/pierr3/vSMR/wiki/Profesional-Simulation-Mode) settings._
+    * _`enable` - if this is set to `true` then the professional simulation mode for correlating aircraft primary targets to flightplan data is enabled, whereas if it is set to `false` then this is disabled and aircraft are always correlated to the correct flightplan data._
+    * _`accept_pilot_squawk` - if this is set to `true` then any aircraft that are squawking a code not listed in the `do_not_autocorrelate_squawks` will be automatically correlated to their correct flight data, otherwise if it is set to `false` this does not occur and any aircraft not squawking a controller assigned code will be treated as uncorrelated._
+    * _`do_not_autocorrelate_squawks` - if an aircraft is squawking a squawk code in this list and has not been assigned it by a controller then their flight data will not automatically be correlated to their target. This list is enclosed in square brackets (`[` and `]`) and each squawk in the list should be enclosed by quotation marks and separated from the next squawk by a comma e.g. `["2000", "2200", "1200"]`._
 
 * `labels` - a settings group that controls the appearance of [Aircraft Tags](https://github.com/pierr3/vSMR/wiki/Tags-and-symbology).
+ * _`auto_deconfliction` - if this is set to `true` aircraft tags will automatically be moved to prevent them from overlapping, otherwise this is disabled when this setting is set to `false`._
+ * _`leader_line_length` - this setting defines the length of the leader lines on airborne aircraft displayed in the approach windows._ 
  * `use_aspeed_for_gate` - if this is set to `true` then the assigned speed of an aircraft within EuroScope will be used for the `gate` tag item, otherwise if it is set to `false` the scratchpad string will used for the `gate` tag item instead.
  * `squawk_error_color` - a sub-settings group defining the colour of the `sqerror` tag item.
     * `r` - the red value of the RGB colour code from `0` to `255`.
@@ -154,29 +156,31 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
       * `r` - the red value of the RGB colour code from `0` to `255`.
       * `g` - the green value of the RGB colour code from `0` to `255`.
       * `b` - the blue value of the RGB colour code from `0` to `255`.
- * `uncorrelated` - a sub-settings group controlling the appearance of the tags of aircraft whose flight plan data has not been correlated to the aircraft target.
-    * `two_lines_tag` - if this is set to `true` then the tag will have two lines, whereas if it is set to `false` the tag will only have a single line.
-    * `line1` - any of the available tag items (with multiple tag items separated by a comma and a newline) declared within the square brackets (`[` and `]`) of this setting will be shown on the first line of the tag. Refer to the bottom of the page for the available tag items and their function. 
-    * `line2` - any of the available tag items (with multiple tag items separated by a comma and a newline) declared within the square brackets (`[` and `]`) of this setting will be shown on the second line of the tag. Refer to the bottom of the page for the available tag items and their function. This will be ignored if the `two_lines_tag` property is set to `false`.
-    * `background_colour` - this second sub-settings group defines the background colour of the tag.
-      * `r` - the red value of the RGB colour code from `0` to `255`.
-      * `g` - the green value of the RGB colour code from `0` to `255`.
-      * `b` - the blue value of the RGB colour code from `0` to `255`.
-      * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
-    * `background_colour_on_runway` - this second sub-settings group defines the background colour of the tag when an aircraft enters a runway monitored by RIMCAS (without an alert).
-      * `r` - the red value of the RGB colour code from `0` to `255`.
-      * `g` - the green value of the RGB colour code from `0` to `255`.
-      * `b` - the blue value of the RGB colour code from `0` to `255`.
-      * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
-    * `text_color` -  this second sub-settings group defines the colour of the text on the aircraft's tag.
-      * `r` - the red value of the RGB colour code from `0` to `255`.
-      * `g` - the green value of the RGB colour code from `0` to `255`.
-      * `b` - the blue value of the RGB colour code from `0` to `255`.
+ * _`uncorrelated` - a sub-settings group controlling the appearance of the tags of aircraft whose flight plan data has not been correlated to the aircraft target._
+    * _`two_lines_tag` - if this is set to `true` then the tag will have two lines, whereas if it is set to `false` the tag will only have a single line._
+    * _`line1` - any of the available tag items (with multiple tag items separated by a comma and a newline) declared within the square brackets (`[` and `]`) of this setting will be shown on the first line of the tag. Refer to the bottom of the page for the available tag items and their function._
+    * _`line2` - any of the available tag items (with multiple tag items separated by a comma and a newline) declared within the square brackets (`[` and `]`) of this setting will be shown on the second line of the tag. Refer to the bottom of the page for the available tag items and their function. This will be ignored if the `two_lines_tag` property is set to `false`._
+    * _`background_colour` - this second sub-settings group defines the background colour of the tag._
+      * _`r` - the red value of the RGB colour code from `0` to `255`._
+      * _`g` - the green value of the RGB colour code from `0` to `255`._
+      * _`b` - the blue value of the RGB colour code from `0` to `255`._
+      * _`a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid._
+    * _`background_colour_on_runway` - this second sub-settings group defines the background colour of the tag when an aircraft enters a runway monitored by RIMCAS (without an alert)._
+      * _`r` - the red value of the RGB colour code from `0` to `255`._
+      * _`g` - the green value of the RGB colour code from `0` to `255`._
+      * _`b` - the blue value of the RGB colour code from `0` to `255`._
+      * _`a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid._
+    * _`text_color` -  this second sub-settings group defines the colour of the text on the aircraft's tag._
+      * _`r` - the red value of the RGB colour code from `0` to `255`._
+      * _`g` - the green value of the RGB colour code from `0` to `255`._
+      * _`b` - the blue value of the RGB colour code from `0` to `255`._
 
 * `rimcas` - a sub-settings group controlling the settings of the [RIMCAS](https://github.com/pierr3/vSMR/wiki/RIMCAS) system.
  * `rimcas_label_only` - If set to true, when a RIMCAS alert triggers, a third line with the color of the stage will appear above the tag with the word "ALERT", if set to false, then the background color of the tag will change.
  * `use_red_symbol_for_emergencies` - If set to true, an aircraft squawking 7700 will have its leader line and symbol in red instead of white.
- * `short_timer` - if this is set to `true` then the timer that shows the time until an arriving aircraft touches down will start showing aircraft when they are 60 seconds from touchdown, whereas if it is set to `false` then aircraft will first be shown when they are 120 seconds from touchdown. It is generally better to use the longer timer if the runway at the airport being controlled handles both arrivals and departures on the same runway and the shorter timer if the runway only handles arrivals.
+ * `short_timer` - if this is set to `true` then the timer that shows the time until an arriving aircraft touches down will start showing aircraft when they are 60 seconds from touchdown, whereas if it is set to `false` then aircraft will first be shown when they are 120 seconds from touchdown. It is generally better to use the longer timer if the runway at the airport being controlled handles both arrivals and departures on the same runway and the shorter timer if the runway only handles arrivals. **Please note this setting will be obsolete from the next public vSMR release and the `timer` and `timer_lvp` settings should be utilised instead.**
+ * _`timer` - this defines the times displayed on this RIMCAS timer in seconds. For example a value of `[60, 45, 30, 15, 0]` defines a RIMCAS timer with 60, 45, 30, 15 and 0 seconds displayed._
+ * _`timer_lvp` - this option is the same as the `timer` option, however it is activated when LVPs are set in vSMR._
  * `rimcas_stage_two_speed_threshold` - if the speed of an aircraft is greater than the speed defined here (in knots) then stage two of the RIMCAS system will activate.
  * `background_color_stage_one` - this second sub-settings group defines the colour of the background of an aircraft's tag when the RIMCAS stage one warning has activated for that aircraft.
     * `r` - the red value of the RGB colour code from `0` to `255`.
@@ -236,17 +240,17 @@ Once you are finished changing your settings, validate your file using this webs
 #### Available Tag Items
 * `actype` - Aircraft type.
 * `callsign` - Aircraft callsign with frequency state and communication type.
-* `sid` - The SID assigned to the aircraft (not yet implemented in the public release).  
+* _`sid` - The SID assigned to the aircraft (not yet implemented in the public release)._
 * `deprwy` - Departure runway.
 * `flightlevel` - Flightlevel/Pressure altitude of the aircraft.
 * `gate` - Gate, from the assigned speed or scratchpad.
 * `gs` - Ground speed of the aircraft.
 * `sate` - Gate, from the assigned speed or scratchpad that changes to speed if speed > 25kts.
 * `sctype` - Aircraft type that changes into squawk error.
-* `ssid` - A short version of the SID assigned to the aircraft (not yet implemented in the public release).
+* _`ssid` - A short version of the SID assigned to the aircraft (not yet implemented in the public release)._
 * `seprwy` - Departure runway that changes to speed if speed > 25kts.
 * `sqerror` - Squawk error if there is one, or empty if there is not.
-* `ssr` - the current squawk of the aircraft (not yet implemented in the public release).
-* `systemid` - The automatically generated system ID for the aircraft (not yet implemented in the public release).
+* _`ssr` - the current squawk of the aircraft (not yet implemented in the public release)._
+* _`systemid` - The automatically generated system ID for the aircraft (not yet implemented in the public release)._
 * `tendency` - Climbing or descending symbol.
 * `wake` - Wake turbulence category.
