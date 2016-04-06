@@ -95,7 +95,7 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
 
 * `labels` - a settings group that controls the appearance of [Aircraft Tags](https://github.com/pierr3/vSMR/wiki/Tags-and-symbology).
  * _`auto_deconfliction` - if this is set to `true` aircraft tags will automatically be moved to prevent them from overlapping, otherwise this is disabled when this setting is set to `false`._
- * _`leader_line_length` - this setting defines the length of the leader lines on airborne aircraft displayed in the approach windows._ 
+ * _`leader_line_length` - this setting defines the length of the leader lines, aka the length of the line between the target and the tag._ 
  * `use_aspeed_for_gate` - if this is set to `true` then the assigned speed of an aircraft within EuroScope will be used for the `gate` tag item, otherwise if it is set to `false` the scratchpad string will used for the `gate` tag item instead.
  * `squawk_error_color` - a sub-settings group defining the colour of the `sqerror` tag item.
     * `r` - the red value of the RGB colour code from `0` to `255`.
