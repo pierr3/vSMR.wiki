@@ -8,6 +8,7 @@ Features:
 * RIMCAS simulation.
 * Approach view window.
 * Hoppie CPDLC clearance system integration.
+* Customizable plugin settings profiles.
 
 You should probably start by reading this:
 
@@ -20,6 +21,6 @@ You should probably start by reading this:
 * [CPDLC clearance system](https://github.com/pierr3/vSMR/wiki/CPDLC-Clearance-system)
 
 If you have an issue with plugin, and only **after** you've read through this, post an issue on github:
-[Raise an issue](https://github.com/pierr3/vSMR/issues)
+[Raise an issue](https://github.com/pierr3/vSMR/issues).
 
-If you have a suggestion, and please think twice before posting, raise an issue and tag it as "enhancement" [Raise an issue for an enhancement](https://github.com/pierr3/vSMR/issues)
+If you have a suggestion, and please think twice before posting, raise an issue and tag it as "enhancement" [Raise an issue for an enhancement](https://github.com/pierr3/vSMR/issues).
