@@ -6,6 +6,8 @@ The extended centrelines are set by the arrival runways selected in the EuroScop
 
 Various aspects of the approach windows can be customized:
 
+* To move the window click on the top bar of the window and drag it to a new position in the EuroScope window.
+* To move the viewpoint of the window click within the window and drag the mouse such that the viewpoint is the desired position.
 * To resize the window click and drag the rectangle in the bottom right of the window until it is the desired size.
 * To rotate the runway(s) and extended centreline(s) select the `R` in the top right of the window and select a number to rotate the approach inset window features clockwise by the selected number of degrees.
 * To filter out aircraft above a particular altitude select the `F` in the top right of the window and select an altitude from the list. Aircraft above this altitude will not appear on the display.
