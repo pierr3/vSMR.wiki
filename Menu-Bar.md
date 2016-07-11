@@ -20,7 +20,7 @@
   * Afterglow: Toggles the display of the aircraft history shadow.
   * GRND Trail Dots: Selects the number of history trail dots to display for aircraft on the ground.
   * APPR Trail Dots: Selects the number of history trail dots to display for airborne aircraft.
-  * Predicted Track Line: Selects the length (in nautical miles) of the leader lines for airborne aircraft.
+  * Predicted Track Line: Selects the length (in minutes) of the leader lines for airborne aircraft.
   * Acquire: After selecting this option click on the target of an uncorrelated aircraft to automatically correlate the selected target to its flightplan data.
   * Release: After selecting this option click on the tag or target of a correlated aircraft to uncorrelate the flightplan data from the target.  
 
