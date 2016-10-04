@@ -36,4 +36,4 @@ By default arrival tags have the following format:
   * Ground Speed.
 
 
-Please note that the bounrdy box for the tag items may not actually lie on the tag item itself - see [this issue](https://github.com/pierr3/vSMR/issues/24).
+Please note that the boundary box for the tag items may not actually lie on the tag item itself - see [this issue](https://github.com/pierr3/vSMR/issues/24).
