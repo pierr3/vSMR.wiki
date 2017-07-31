@@ -85,6 +85,8 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
 
 * `name` - this controls the name of the vSMR profile - this name will be shown within the profiles selection box in the [Menu](https://github.com/pierr3/vSMR/wiki/Menu-Bar) and will load the settings contained within this settings profile when selected.,
 
+* `cursor` - this controls what mouse cursor should be used in Euroscope. By defaut the SMR cursor (black) will be used but the standard Windows cursor (white) can be used by setting it to `Default`.
+
 * `font` - a settings group that controls the properties of the font used by vSMR.
  * `font_name` - the name of the font that will be used. This can be any font which is installed on your computer.
  * `weight` - controls the font styling/weight, this can be set to `Regular`, `Bold`, or `Italic`.
