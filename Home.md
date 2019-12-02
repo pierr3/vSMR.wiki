@@ -8,7 +8,7 @@ Features:
 * A realistic simulation mode.
 * RIMCAS simulation.
 * Approach view window.
-* Hoppie CPDLC clearance system integration.
+* Hoppie's ACARS CPDLC clearance system integration.
 * Customizable plugin settings profiles.
 
 Images:
