@@ -1,4 +1,4 @@
-![EGGP vSMR display - 11 aircraft with uncorrelated squawks](https://i.imgur.com/pDFuP7n.png)
+![EGGP vSMR display - 11 aircraft with uncorrelated squawks](https://i.imgur.com/AhsafkJ.png)
 
 Do you feel that VATSIM ground controlling is too easy by being able to look at all the aircraft tags? Professional simulation mode in vSMR simulates a more realistic SMR by not displaying an aircraft's tag until they squawk their assigned squawk code. To enable it, in your vSMR config (vSMR_Profiles.json), under the `filters` tag, change `enable` under `pro_mode` from `false` to `true`.
 
