@@ -5,6 +5,7 @@ Here you should find out everything that there is to know about the plugin, feel
 Features:
 * Custom aircraft polygons with history trails.
 * Realistic aircraft tags.
+* A realistic simulation mode.
 * RIMCAS simulation.
 * Approach view window.
 * Hoppie CPDLC clearance system integration.
