@@ -1,4 +1,4 @@
-The majority of vSMRs settings are read from a `.json` file called `vSMR_Profiles.json` located in the same directory that that plugin is in. This file can be opened and edited in any plain text editor such as Notepad.
+The majority of vSMR's settings are read from a `.json` file called `vSMR_Profiles.json` located in the same directory that that plugin is in. This file can be opened and edited in any plain text editor such as Notepad.
 
 By default this file contains one profile called "Default". After alternative profiles have been created they can be selected via the vSMR [Menu](https://github.com/pierr3/vSMR/wiki/Menu-Bar) within EuroScope.
 
@@ -102,7 +102,7 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
  * `hide_above_spd` - the maximum speed (in knots) that aircraft can be at before they do not appear on the SMR screen.
  * `radar_range_nm` - the maximum range (in nautical miles) an aircraft can be from the airport being controlled before they do not appear on the SMR screen. 30 nm is a realistic value for an SMR.
  * `night_alpha_setting` - the brightness of the SMR when the `Night Mode` option is selected from the [Menu](https://github.com/pierr3/vSMR/wiki/Menu-Bar) as an alpha value when `255` will be normal brightness and `0` will be completely dark.
- * `pro_mode` - a settings group controlling the [Professional Simulation Mode](https://github.com/pierr3/vSMR/wiki/Profesional-Simulation-Mode) settings.
+ * `pro_mode` - a settings group controlling the [Professional Simulation Mode](https://github.com/pierr3/vSMR/wiki/Professional-Simulation-Mode) settings.
     * `enable` - if this is set to `true` then the professional simulation mode for correlating aircraft primary targets to flightplan data is enabled, whereas if it is set to `false` then this is disabled and aircraft will always be automatically correlated to the correct flightplan data.
     * `accept_pilot_squawk` - if this is set to `true` then any aircraft that are squawking a code not listed in the `do_not_autocorrelate_squawks` list will be automatically correlated to their correct flight data, otherwise if it is set to `false` this does not occur and any aircraft not squawking a controller assigned code will be treated as uncorrelated.
     * `do_not_autocorrelate_squawks` - if an aircraft is squawking a squawk code in this list and has not been assigned it by a controller then their flight data will not automatically be correlated to their target. This list is enclosed in square brackets (`[` and `]`) and each squawk in the list should be enclosed by quotation marks and separated from the next squawk by a comma e.g. `["2000", "2200", "1200"]`.
