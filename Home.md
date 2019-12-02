@@ -13,7 +13,7 @@ Features:
 
 Images:
 
-![EGGP vSMR display - 11 aircraft with uncorrelated squawks](https://i.imgur.com/pDFuP7n.png)
+![EGGP vSMR display - 11 aircraft with uncorrelated squawks](https://i.imgur.com/AhsafkJ.png)
 
 You should probably start by reading this:
 
