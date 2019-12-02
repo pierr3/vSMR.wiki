@@ -28,7 +28,7 @@
 
   ![Colours Menu](https://w50.co.uk/images/vSMR/Menu%20Bar/Colours.PNG)
   * Colour Settings: Allows the toggling between day colours and night colours. These can be changed in the [vSMR Settings File](https://github.com/pierr3/vSMR/wiki/Editing-the-Plugin-Settings-%28.json-file%29).
-  * Brightness: Opens a secondary menu which allows the brightness of individual elements on the display to be changed.
+  * Brightness: Opens a secondary menu which allows the brightness of individual elements on the display to be changed (Day or Night)
 
 5. Alerts Menu
 
