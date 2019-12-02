@@ -11,6 +11,10 @@ Features:
 * Hoppie CPDLC clearance system integration.
 * Customizable plugin settings profiles.
 
+Images:
+
+![EGGP vSMR display - 11 aircraft with uncorrelated squawks](https://i.imgur.com/pDFuP7n.png)
+
 You should probably start by reading this:
 
 * [Installing or Updating the plugin](https://github.com/pierr3/vSMR/wiki/Installing-and-updating-the-plugin)
