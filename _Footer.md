@@ -1,1 +1,1 @@
-vSMR Plugin for EuroScope 3.2 | GPL v3 | Feel free to complete the wiki !
+vSMR Plugin for EuroScope 3.2 | GPL v3 | Wiki edits are appreciated!
