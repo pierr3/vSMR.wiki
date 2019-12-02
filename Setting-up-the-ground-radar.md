@@ -8,7 +8,7 @@ In order to setup vSMR to work with EuroScope, it requires some modification of 
 
 3. Find the line that says `DisplayTypeNeedRadarContent:1` and change it to `DisplayTypeNeedRadarContent:0`. Save the file and close the editor.
 
-4. Open up EuroScope and load the ASR file you just edited. On the top left grey menu bar, click "EGKK" and type in caps the ICAO code of the airport you are going to control.
+4. Open up EuroScope and load the ASR file you just edited. On the top left grey menu bar, click "LFPG" and type in caps the ICAO code of the airport you are going to control.
 
 5. You will now be able to load that ASR file each time you want to use the plugin, well done!
 
@@ -18,6 +18,6 @@ In order to setup vSMR to work with EuroScope, it requires some modification of 
 
 2. Save the ASR file by clicking "Open SCT" and "Save As", place it where ever you want.
 
-3. On the top left grey menu bar, click "EGKK" and type in caps the ICAO code of the airport you are going to control.
+3. On the top left grey menu bar, click "LFPG" and type in caps the ICAO code of the airport you are going to control.
 
 4. You will now be able to load that ASR file each time you want to use the plugin, well done!
