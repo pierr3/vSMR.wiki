@@ -81,6 +81,24 @@ Within the settings file the settings take the format:
 ```
 Where `<Setting Name>` denotes an identifier for the setting and the `<Setting Value>` is what the setting is set to. There are also some grouped settings such as the `font` settings where a single setting name contains multiple sub settings. The following section will describe what effect changing each setting value will have on the behaviour of the vSMR plugin when the profile whose settings have been changed are loaded.
 
+#### Available Tag Items For `labels`
+* `callsign` - displays callsign with frequency state & communication type
+* `groundstatus` - displays status of aircraft (e.g. PUSH, TAXI, DEPA)
+* `actype` - displays aircraft type
+* `sctype` - displays aircraft type & overrides with squawk error
+* `sqerror` - displays if there is a squawk error, otherwise empty
+* `deprwy` - displays departure runway
+* `seprwy` - displays departure runway & overrides with speed if it is over 25 knots
+* `gate` - displays assigned gate from scratchpad or speed column
+* `sate` - displays assigned gate from scratchpad or speed column & overrides with speed if it is over 25 knots
+* `flightlevel` - displays flightlevel/pressure altitude
+* `gs` - displays ground speed
+* `tendency` - displays climbing/descending symbol
+* `wake` - displays wake turbulence category
+* `ssr` - displays the current squawk
+* `asid` - displays the assigned SID
+* `ssid` - displays abbreviated version of SID
+
 **Please note that some settings may not be operational in the current vSMR public release beta version and are included for reference only. These settings should be italicised.**
 
 * `name` - this controls the name of the vSMR profile - this name will be shown within the profiles selection box in the [Menu](https://github.com/pierr3/vSMR/wiki/Menu-Bar) and will load the settings contained within this settings profile when selected.,
@@ -274,21 +292,3 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
        * `path_lvp` - this will define the runway outline as a set of joined latitude-longitude co-ordinates for low visibility operations. The syntax required is the same as that for the `path` setting.
 
 Once you are finished changing your settings, it is recommended that you validate your file using this website before using it with the plugin: [jsonlint.com](http://jsonlint.com). If you make any mistakes in the syntax of the settings file vSMR will inform you when you next open EuroScope.
-
-#### Available Tag Items
-* `actype` - Aircraft type.
-* `callsign` - Aircraft callsign with frequency state and communication type.
-* `sid` - The SID assigned to the aircraft.
-* `deprwy` - Departure runway.
-* `flightlevel` - Flightlevel/Pressure altitude of the aircraft.
-* `gate` - Gate, from the assigned speed or scratchpad.
-* `gs` - Ground speed of the aircraft.
-* `sate` - Gate, from the assigned speed or scratchpad that changes to speed if speed > 25kts.
-* `sctype` - Aircraft type that changes into squawk error.
-* `ssid` - A short version of the SID assigned to the aircraft.
-* `seprwy` - Departure runway that changes to speed if speed > 25kts.
-* `sqerror` - Squawk error if there is one, or empty if there is not.
-* `ssr` - the current squawk of the aircraft.
-* `systemid` - The automatically generated system ID for the aircraft.
-* `tendency` - Climbing or descending symbol.
-* `wake` - Wake turbulence category.
