@@ -27,8 +27,8 @@ A list of all available tags to use in the vSMR settings file is as follows:
   * `tendency` - displays climbing/descending symbol
   * `wake` - displays wake turbulence category
   * `ssr` - displays the current squawk
-  * `dep` - displays the assigned SID (unconfirmed if working)
-  * `sep` - displays abbreviated version of SID (unconfirmed if working)
+  * `asid` - displays the assigned SID
+  * `ssid` - displays abbreviated version of SID
 
 **1. Departure tags**
 
