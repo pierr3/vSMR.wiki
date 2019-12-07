@@ -20,6 +20,10 @@ A list of all available tags to use in the vSMR settings file is as follows:
   * `sqerror` - displays if there is a squawk error, otherwise empty
   * `deprwy` - displays departure runway
   * `seprwy` - displays departure runway & overrides with speed if it is over 25 knots
+  * `arvrwy` - displays arrival runway
+  * `srvrwy` - displays speed & overrides with 
+  * `origin` - displays ICAO origin aerodrome
+  * `dest` - displays ICAO destination aerodrome
   * `gate` - displays assigned gate from scratchpad or speed column
   * `sate` - displays assigned gate from scratchpad or speed column & overrides with speed if it is over 25 knots
   * `flightlevel` - displays flightlevel/pressure altitude
@@ -27,31 +31,35 @@ A list of all available tags to use in the vSMR settings file is as follows:
   * `tendency` - displays climbing/descending symbol
   * `wake` - displays wake turbulence category
   * `ssr` - displays the current squawk
-  * `asid` - displays the assigned SID
-  * `ssid` - displays abbreviated version of SID
+  * `sid` - displays the assigned SID
+  * `shid` - displays abbreviated version of SID
 
 **1. Departure tags**
 
 By default departure tags have the following format:
-  * Callsign: Right-click brings the voice communication menu.
-  * A/C type/Squawk error indicator: Right-click brings the FP dialog box.
+  * Callsign: Right-click brings up the handoff menu.
+  * Destination/Aircraft type/SID: Right-click brings up the FP box.
+  * Ground status: Right-click brings up the ground status menu.
   * Assigned departure runway: Opens the assigned runway list.
 
 **2. Arrival tags**
 
 By default arrival tags have the following format:
-  * Callsign: Right-click brings the voice communication menu.
-  * Gate: Right-click brings scratch pad edit dialog box (the gate is stored in the scratchpad).
-  * A/C type: Right-click brings the FP dialog box.
+  * Callsign: Right-click brings up the handoff menu.
+  * Speed -> arrival runway: Right-click brings up the runway assignment dialog.
+  * Gate: Right-click brings up the scratch pad edit dialog box (the gate is stored in the scratchpad).
+  * A/C type: Right-click brings up the FP dialog box.
 
 
 **3. Airborne tags**
 
 By default arrival tags have the following format:
-  * Callsign: Right click brings the voice communication menu.
-  * Altitude/Flightlevel.
-  * Tendency.
+  * Callsign: Right-click brings up the handoff menu.
+  * Departure: Right-click brings up the FP dialog box.
   * Ground Speed.
+  * Tendency.
+  * Altitude/Flightlevel.
+  * Aircraft type/Destination: Right-click brings up the FP dialog box.
 
 
 Please note that the boundary box for the tag items may not actually lie on the tag item itself - see [this issue](https://github.com/pierr3/vSMR/issues/24).
