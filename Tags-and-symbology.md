@@ -13,6 +13,7 @@ Departure tags are blue by default, arrival tags are red by default and airborne
 The content and colouring of all of the tag types can be customized by editing the relevant section of the `labels` settings group in the [vSMR settings file](https://github.com/pierr3/vSMR/wiki/Editing-the-Plugin-Settings-%28.json-file%29).
 
 A list of all available tags to use in the vSMR settings file is as follows:
+(! means only available in nightly build)
   * `callsign` - displays callsign & communication type
   * `groundstatus` - displays status of aircraft (e.g. PUSH, TAXI, DEPA)
   * `actype` - displays aircraft type
@@ -20,10 +21,10 @@ A list of all available tags to use in the vSMR settings file is as follows:
   * `sqerror` - displays if there is a squawk error, otherwise empty
   * `deprwy` - displays departure runway
   * `seprwy` - displays departure runway & overrides with speed if it is over 25 knots
-  * `arvrwy` - displays arrival runway
-  * `srvrwy` - displays speed & overrides with 
-  * `origin` - displays ICAO origin aerodrome
-  * `dest` - displays ICAO destination aerodrome
+  * ! `arvrwy` - displays arrival runway
+  * ! `srvrwy` - displays speed & overrides with 
+  * ! `origin` - displays ICAO origin aerodrome
+  * ! `dest` - displays ICAO destination aerodrome
   * `gate` - displays assigned gate from scratchpad or speed column
   * `sate` - displays assigned gate from scratchpad or speed column & overrides with speed if it is over 25 knots
   * `flightlevel` - displays flightlevel/pressure altitude
@@ -31,8 +32,8 @@ A list of all available tags to use in the vSMR settings file is as follows:
   * `tendency` - displays climbing/descending symbol
   * `wake` - displays wake turbulence category
   * `ssr` - displays the current squawk
-  * `sid` - displays the assigned SID
-  * `shid` - displays abbreviated version of SID
+  * `asid` - displays the assigned SID
+  * `ssid` - displays abbreviated version of SID
 
 **1. Departure tags**
 
