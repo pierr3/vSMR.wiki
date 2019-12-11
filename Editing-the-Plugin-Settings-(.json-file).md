@@ -81,24 +81,6 @@ Within the settings file the settings take the format:
 ```
 Where `<Setting Name>` denotes an identifier for the setting and the `<Setting Value>` is what the setting is set to. There are also some grouped settings such as the `font` settings where a single setting name contains multiple sub settings. The following section will describe what effect changing each setting value will have on the behaviour of the vSMR plugin when the profile whose settings have been changed are loaded.
 
-#### Available Tag Items For `labels`
-* `callsign` - displays callsign with frequency state & communication type
-* `groundstatus` - displays status of aircraft (e.g. PUSH, TAXI, DEPA)
-* `actype` - displays aircraft type
-* `sctype` - displays aircraft type & overrides with squawk error
-* `sqerror` - displays if there is a squawk error, otherwise empty
-* `deprwy` - displays departure runway
-* `seprwy` - displays departure runway & overrides with speed if it is over 25 knots
-* `gate` - displays assigned gate from scratchpad or speed column
-* `sate` - displays assigned gate from scratchpad or speed column & overrides with speed if it is over 25 knots
-* `flightlevel` - displays flightlevel/pressure altitude
-* `gs` - displays ground speed
-* `tendency` - displays climbing/descending symbol
-* `wake` - displays wake turbulence category
-* `ssr` - displays the current squawk
-* `asid` - displays the assigned SID
-* `ssid` - displays abbreviated version of SID
-
 **Please note that some settings may not be operational in the current vSMR public release beta version and are included for reference only. These settings should be italicised.**
 
 * `name` - this controls the name of the vSMR profile - this name will be shown within the profiles selection box in the [Menu](https://github.com/pierr3/vSMR/wiki/Menu-Bar) and will load the settings contained within this settings profile when selected.,
@@ -287,6 +269,13 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
     * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
 * `maps` -  a sub-settings group controlling the definition of custom airport runway boundaries.
  * `<Airport ICAO>` - the first defined parameter should be the ICAO code of the airport for which custom runway boundaries are to be defined. The subsequent options are then a sub-set of this defined airport and multiple airports and runway definitions can be defined.
+    * `sids` - a sub-settings group controlling what background colours should correspond with which SID.
+       * `names` - a list of SIDs defined within a set of square brackets, followed by a comma (basically, an array)
+       * `color` - this defines the background colour of tags with the SIDs defined in `names`:
+          * `r` - the red value of the RGB colour code from `0` to `255`.
+          * `g` - the green value of the RGB colour code from `0` to `255`.
+          * `b` - the blue value of the RGB colour code from `0` to `255`.
+          * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
     * `runway_name` - the name of the runway which is to be defined - this should match the name of the runway in EuroScope e.g. for runway 09L this parameter should be set to `09L`. Runways only need to be defined once: it is not necessary to define another runway boundary for the opposite runway direction.
        * `path` - this defines the runway outline as a set of joined latitude-longitude co-ordinates for normal visibility operations. Each co-ordinate should be defined within a set of square brackets and each co-ordinate should be separated by the next co-ordinate by a comma. It is not necessary to explicitly define the end point of the runway outline as the starting co-ordinate. An easy way to define runway outlines is using the `.sline` command in EuroScope see [this page](http://euroscope.hu/mediawiki/index.php?title=Command_Line_Reference) for information on its usage.
        * `path_lvp` - this will define the runway outline as a set of joined latitude-longitude co-ordinates for low visibility operations. The syntax required is the same as that for the `path` setting.
