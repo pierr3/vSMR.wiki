@@ -269,7 +269,7 @@ Where `<Setting Name>` denotes an identifier for the setting and the `<Setting V
     * `a` - the alpha value code (controls the transparency) of the item from `0` to `255` where `0` is transparent and `255` is solid.
 * `maps` -  a sub-settings group controlling the definition of custom airport runway boundaries.
  * `<Airport ICAO>` - the first defined parameter should be the ICAO code of the airport for which custom runway boundaries are to be defined. The subsequent options are then a sub-set of this defined airport and multiple airports and runway definitions can be defined.
-    * `sids` - a sub-settings group controlling what background colours should correspond with which SID.
+    * *`sids`* - a sub-settings group controlling what background colours should correspond with which SID.
        * `names` - a list of SIDs defined within a set of square brackets, followed by a comma (basically, an array)
        * `color` - this defines the background colour of tags with the SIDs defined in `names`:
           * `r` - the red value of the RGB colour code from `0` to `255`.
