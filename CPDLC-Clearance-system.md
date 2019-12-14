@@ -1,7 +1,5 @@
 The plugin features an integrated CPDLC clearance system via the [Hoppie ACARS system](http://www.hoppie.nl/acars/).
 
-Warning: This feature is fully functional, but still experimental, so it might not be extremely realistic so far.
-
 Using it is pretty simple, first you need to configure the plugin:
 
 1. In ES chat, type `.smr`, a popup window will appear (see image below), enter in there your station logon callsign (should be the ICAO code of the airport), and your Hoppie's logon password (Get it [here](http://www.hoppie.nl/acars/system/register.html)).
