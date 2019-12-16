@@ -16,6 +16,7 @@ Images:
 ![EGGP vSMR display - 11 aircraft with uncorrelated squawks](https://i.imgur.com/AhsafkJ.png)
 ![EGGP vSMR display - 5 uncorrelated aircraft; 1 at holding point and 1 on runway](https://i.imgur.com/68BOx1S.png)
 ![EGJJ vSMR display - 8 correlated aircraft](https://i.imgur.com/rEjpgA8.png)
+![EGKK vSMR display - 4 aircraft](https://i.imgur.com/N9OOcAF.png)
 
 You should probably start by reading this:
 
