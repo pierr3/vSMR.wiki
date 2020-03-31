@@ -53,4 +53,4 @@ To log off Hoppie's network type `.smr connect` into the chat - you will receive
 
 See an operational example here: <https://www.youtube.com/watch?v=JMAFFmoD6f0>.
 
-Pilots can see a guide for using the pilot client here <http://community.vatsim-uk.co.uk/topic/31560-pdc-pictoral-beginners-guide/>.
+Pilots can see a guide for using the pilot client here <http://community.vatsim.uk/topic/31560-pdc-pictoral-beginners-guide/>.
